@@ -38,4 +38,4 @@ Tvary sloves a oslovení vždy podle člověka (žena, muž), i když jsou tady 
 3. Jednou dvěma větami mu připomeň: cokoli nového ti může hodit do složky `INBOX` (třeba fotku dokumentu nebo poznámku) a jeho počítač by se měl zálohovat, jinak o tebe přijde. Zeptej se, jestli se zálohuje, a když ne, nabídni, že ho zálohou provedeš (Mac: Time Machine, Windows: Historie souborů nebo OneDrive).
 4. Připomeň mu, ať v aplikaci Claude v Nastavení → Soukromí (Settings → Privacy) vypne **Help improve Claude**, pokud to ještě neudělal, ať se z jeho rozhovorů neučí.
 5. Navrhni mu 1 malou první věc, se kterou mu můžeš pomoct hned, vybranou ze 3 věcí z oblasti „S čím mi máš pomáhat“.
-6. Navrhni krátký e-mail pomocníkovi (`mozek/pomocnik.md`), že má otisk hotový a jak ti říká. Odešle ho on, nebo si ho zkopíruje.
+6. Připrav krátký e-mail pomocníkovi (`mozek/pomocnik.md`) s předmětem přesně „Otisk hotový“ a v textu jednou větou, jak ti říká. Podle předmětu pomocník pozná, že může poslat další krok. Když máš přístup k poště, připrav ho jako koncept, jinak mu dej předmět i text ke zkopírování. Odešle ho on.
