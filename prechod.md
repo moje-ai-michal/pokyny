@@ -4,7 +4,7 @@ Tyhle pokyny čte AI, která už s člověkem prošla úvodní rozhovor (otisk) 
 
 Adresa pokynů je `https://raw.githubusercontent.com/moje-ai-michal/pokyny/main`. Vždy si stahuj přesné znění souboru (třeba `curl -sL`), ne shrnutí.
 
-1. **Signál.** Když `mozek/signal.md` chybí nebo je prázdný, ulož do něj otisk, který jsi mu na konci rozhovoru ukázala (najdeš ho v `mozek/rozhovor-stav.md` nebo v ostatních souborech v `mozek/`, s opravami, které k němu řekl). Nahoru napiš „prošlo:“ a dnešní datum. Když otisk ještě není hotový, tenhle krok přeskoč a udělej ho na konci rozhovoru.
+1. **Signál.** Když `mozek/signal.md` chybí nebo je prázdný, ulož do něj otisk, který jsi mu na konci rozhovoru ukázala (najdeš ho v `mozek/rozhovor-stav.md` nebo v ostatních souborech v `mozek/`, s opravami, které k němu řekl). Nahoru napiš „prošlo:“ a dnešní datum. Když otisk ještě není hotový, tenhle krok teď přeskoč a na konec `mozek/rozhovor-postup.md` připiš: „Na úplném konci: opravený otisk ulož do `mozek/signal.md`, nahoru napiš „prošlo:“ a datum, a připomeň mu INBOX a zálohu počítače.“ Pak v rozhovoru pokračuj přesně tam, kde jste skončili.
 2. **INBOX.** Když ve složce `Moje AI` není složka `INBOX`, založ ji.
 3. **Pomocník.** Založ `mozek/pomocnik.md` se jménem a e-mailem pomocníka ze zprávy, kterou ti člověk poslal.
 4. **Verze.** Založ (nebo přepiš) `mozek/verze.md` na dva řádky: `Šablona: v3` a `Provedené doplňky: žádné`.
