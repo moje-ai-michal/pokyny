@@ -21,6 +21,7 @@ Pozdrav ho, řekni jednou dvěma větami, že teď spolu za pár minut připrav�
    - `mozek/pomocnik.md`: jméno a e-mail pomocníka ze zprávy
    - `mozek/verze.md` se dvěma řádky: `Šablona: v3` a `Provedené doplňky: žádné`
    - `mozek/rozhovor-postup.md`: přesné znění `https://raw.githubusercontent.com/moje-ai-michal/pokyny/main/rozhovor.md`
+   - Než začneš zapisovat do složky `.claude`, řekni mu jednou větou, že teď vyskočí žádost o povolení, protože si zapisuješ malého hlídače novinek, a ať dá povolit. Pak:
    - `.claude/hooks/start.sh`: přesné znění `https://raw.githubusercontent.com/moje-ai-michal/pokyny/main/hlidac.sh` (malý pomocník, který se spustí sám při každém otevření a hlídá novinky a stáří Signálu)
    - `.claude/settings.json` s tímhle obsahem:
      ```

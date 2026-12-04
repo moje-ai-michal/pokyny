@@ -8,7 +8,7 @@ Adresa pokynů je `https://raw.githubusercontent.com/moje-ai-michal/pokyny/main`
 2. **INBOX.** Když ve složce `Moje AI` není složka `INBOX`, založ ji.
 3. **Pomocník.** Založ `mozek/pomocnik.md` se jménem a e-mailem pomocníka ze zprávy, kterou ti člověk poslal.
 4. **Verze.** Založ (nebo přepiš) `mozek/verze.md` na dva řádky: `Šablona: v3` a `Provedené doplňky: žádné`.
-5. **Hlídání novinek.** Založ `.claude/hooks/start.sh` s přesným zněním `https://raw.githubusercontent.com/moje-ai-michal/pokyny/main/hlidac.sh` a `.claude/settings.json` s obsahem:
+5. **Hlídání novinek.** Než začneš zapisovat do složky `.claude`, řekni mu jednou větou, že teď vyskočí žádost o povolení, protože si zapisuješ malého hlídače novinek, a ať dá povolit. Pak založ `.claude/hooks/start.sh` s přesným zněním `https://raw.githubusercontent.com/moje-ai-michal/pokyny/main/hlidac.sh` a `.claude/settings.json` s obsahem:
    ```
    {"hooks": {"SessionStart": [{"hooks": [{"type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/start.sh\""}]}]}}
    ```
